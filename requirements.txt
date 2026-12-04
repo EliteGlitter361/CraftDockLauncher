@@ -1,0 +1,7 @@
+# Windows x64 / CPython 3.13 (standard GIL build)
+PySide6>=6.11.0,<6.13.0
+PySide6-Fluent-Widgets>=1.11.3
+# Qt-only image backend: no NumPy / SciPy / Pillow dependencies.
+minecraft-launcher-lib>=8.0
+requests>=2.32,<3
+packaging>=24,<27
